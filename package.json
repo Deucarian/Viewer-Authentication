@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.authentication",
   "version": "1.1.0",
-  "displayName": "Deucarian Authentication",
+  "displayName": "KernKit Authentication",
   "description": "Reusable authentication composition, Edit Mode token acquisition, optional server validation, sanitized lifecycle commands, and local-only editor tooling.",
   "unity": "2021.3",
   "license": "MIT",
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/Deucarian/Viewer-Authentication.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "authentication",
     "session",
     "token"
