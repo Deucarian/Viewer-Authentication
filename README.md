@@ -1,4 +1,4 @@
-# Deucarian Authentication
+# KernKit Authentication
 
 ## Asset selection and project defaults
 
@@ -27,7 +27,7 @@ Command Routing dependency.
 
 ## Install
 
-Install the package through the Deucarian Package Installer.
+Install the package through KernKit Package Installer.
 
 ## Runtime composition
 
@@ -62,7 +62,7 @@ four/five-argument constructor remains source-compatible for simpler legacy
 integrations. Persistence identity must not be derived from a transient window
 or viewer registration ID.
 
-`AuthenticationSession` composes Deucarian Session and Session API Integration.
+`AuthenticationSession` composes KernKit Session and Session API Integration.
 Transient sessions use `InMemorySessionStore`. Integrations that own another
 secure store can supply it through the `ISessionStore` constructor. The same
 session backs API authentication, status, refresh, validation, and clear.
@@ -78,7 +78,7 @@ There is no Resources convention, default profile loader, or implicit target.
 
 ## Secure Editor persistence
 
-Open **Deucarian Control Center > Connections > Authentication**.
+Open **KernKits Control Center > Connections > Authentication**.
 
 Opt-in remembering writes an encrypted session envelope below
 `Library/Deucarian/Authentication/Sessions`. On Windows, encryption uses the
