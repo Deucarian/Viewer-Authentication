@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.authentication",
-  "displayName": "Deucarian Authentication",
+  "displayName": "KernKit Authentication",
   "samplePolicy": "compiled-example",
   "operationalPackage": false,
   "ownedCapabilities": [
